@@ -5,21 +5,21 @@
 class Lincli < Formula
   desc "Linear CLI for humans and AI agents - JSON-first, headless-friendly"
   homepage "https://github.com/alexgrais/lin"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/alexgrais/lin/releases/download/v0.1.0/lin_0.1.0_darwin_amd64.tar.gz"
-      sha256 "273cfbafd749b0d0ef845b31dfae414c263007f4edd177df3a3ce7e4a55f1052"
+      url "https://github.com/alexgrais/lin/releases/download/v0.1.1/lin_0.1.1_darwin_amd64.tar.gz"
+      sha256 "278cbbef73d333d5ede3a6b0c8ce54198e89d6518dc1d2e31d1216eef24be7e1"
 
       define_method(:install) do
         bin.install "lin"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/alexgrais/lin/releases/download/v0.1.0/lin_0.1.0_darwin_arm64.tar.gz"
-      sha256 "24738722ac48864e3b566a99f0dd4a0d7c76ef910e2c64f9337fe93f4bc77595"
+      url "https://github.com/alexgrais/lin/releases/download/v0.1.1/lin_0.1.1_darwin_arm64.tar.gz"
+      sha256 "e7eb62bc4bb86f5953e8d1d91672f962eea9c3149cf82894dd1c91be7395907c"
 
       define_method(:install) do
         bin.install "lin"
@@ -29,15 +29,15 @@ class Lincli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/alexgrais/lin/releases/download/v0.1.0/lin_0.1.0_linux_amd64.tar.gz"
-      sha256 "1d7849a6a2fcbff15f0ea947e8eaeeb37baa1ac8fca0816a92a2661f3dbe0538"
+      url "https://github.com/alexgrais/lin/releases/download/v0.1.1/lin_0.1.1_linux_amd64.tar.gz"
+      sha256 "56dce72e9254b45a4187720293ab8fcf2067a8697c2aa4e8b9d7fd6ca1865b25"
       define_method(:install) do
         bin.install "lin"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/alexgrais/lin/releases/download/v0.1.0/lin_0.1.0_linux_arm64.tar.gz"
-      sha256 "80db573bd5747395b96b34673bd7d1b4fcebf30d53a3ef877a8cadb22e39ee37"
+      url "https://github.com/alexgrais/lin/releases/download/v0.1.1/lin_0.1.1_linux_arm64.tar.gz"
+      sha256 "9ccc65192c861c2a7cc4ec73f7869d873c7a47229f4bd436c8d224760b0df4f2"
       define_method(:install) do
         bin.install "lin"
       end
